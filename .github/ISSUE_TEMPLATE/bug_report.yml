@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in Pipedown doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Можно писать по-русски.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead. A screenshot of the menu helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: The app or the site
+      description: What you were turning down. For a browser tab, name the browser and the site.
+      placeholder: "Discord, or Safari with youtube.com"
+    validations:
+      required: true
+  - type: input
+    id: pipedown
+    attributes:
+      label: Pipedown version
+      description: In Finder, select Pipedown in Applications and press ⌘I.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "macOS 26.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: output
+    attributes:
+      label: Where the sound goes
+      options:
+        - Built-in speakers
+        - Wired headphones
+        - Bluetooth headphones or speaker
+        - A display, an audio interface or something else

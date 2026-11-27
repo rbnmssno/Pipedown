@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Pipedown";
+"CFBundleName" = "Pipedown";
+"NSAudioCaptureUsageDescription" = "Pipedown меняет громкость отдельных приложений: берёт звук приложения и проигрывает его тише. Ничего не записывается и не сохраняется.";
+"NSAppleEventsUsageDescription" = "Pipedown меняет громкость вкладки браузера, прося страницу играть тише, а громкость Spotify и «Музыки» — их собственной настройкой.";

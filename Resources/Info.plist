@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleLocalizations</key><array><string>en</string><string>ru</string></array>
+	<key>CFBundleExecutable</key><string>Pipedown</string>
+	<key>CFBundleIdentifier</key><string>app.pipedown.Pipedown</string>
+	<key>CFBundleName</key><string>Pipedown</string>
+	<key>CFBundleDisplayName</key><string>Pipedown</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>1.0.0</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>CFBundleIconName</key><string>AppIcon</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+	<key>LSMinimumSystemVersion</key><string>14.2</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+	<key>NSHumanReadableCopyright</key><string>Copyright © 2026 rbnmssno. MIT License.</string>
+	<key>NSAudioCaptureUsageDescription</key><string>Pipedown changes the volume of single apps: it takes an app's sound and plays it back quieter. Nothing is recorded or kept.</string>
+	<key>NSAppleEventsUsageDescription</key><string>Pipedown sets the volume of a browser tab by asking the page to play quieter, and the volume of Spotify and Music with their own volume setting.</string>
+</dict>
+</plist>

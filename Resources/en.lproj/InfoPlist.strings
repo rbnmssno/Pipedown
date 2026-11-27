@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Pipedown";
+"CFBundleName" = "Pipedown";
+"NSAudioCaptureUsageDescription" = "Pipedown changes the volume of single apps: it takes an app's sound and plays it back quieter. Nothing is recorded or kept.";
+"NSAppleEventsUsageDescription" = "Pipedown sets the volume of a browser tab by asking the page to play quieter, and the volume of Spotify and Music with their own volume setting.";
